@@ -1,0 +1,20 @@
+# Java heap dumps
+*.hprof
+
+# Keystore files (sensitive)
+*.keystore
+*.jks
+keystore.properties
+
+# Gradle
+.gradle/
+build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
